@@ -1,0 +1,10 @@
+id,name,email,password,account,balance,status
+1,Rahul Sharma,rahul@gmail.com,1234,100000000001,7220,frozen
+2,Amit Patil,amit@gmail.com,1234,100000000002,34500,active
+3,Priya Deshmukh,priya@gmail.com,1234,100000000003,57003,active
+4,Sneha Joshi,sneha@gmail.com,1234,100000000004,1500,active
+5,Rohit Kulkarni,rohit@gmail.com,1234,100000000005,10197,active
+6,SOLANKE VYANKATESH MOKIND,vyanki@gmail.com,123,100000000006,67900,active
+7,Yogita Varma,yogi123@gmail.com,123,100000000007,49000,active
+8,Arvind Kadam,arvi1@gmail.com,123,100000000008,500,active
+9,Harshad Kale,harshad123@gmail.com,123,100000000009,499000,active
